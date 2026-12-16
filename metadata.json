@@ -1,0 +1,16 @@
+{
+  "name": "ChatGPT Psychosis",
+  "symbol": "PSYCHOSIS",
+  "description": "ChatGPT Psychosis is so much worse than you think. 890K+ views, one robot face, zero memory. On Solana. Not financial advice.",
+  "image": "https://raw.githubusercontent.com/p1zer0/psychosis-assets/main/logo.png",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/p1zer0/psychosis-assets/main/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  },
+  "creators": []
+}
